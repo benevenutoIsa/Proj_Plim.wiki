@@ -1,7 +1,3 @@
-<p align="right">
-  <img src="imagens/logo_plim.jpg" width="150">
-</p>
-
 # PLIM – Uma Loja de Jogos Online  
 ---
 
@@ -21,4 +17,6 @@ A **PLIM** se diferencia ao unificar o mercado, proporcionando uma alternativa i
 
 ## O Futuro da PLIM  
 
-Nosso compromisso é evoluir constantemente, acompanhando as tendências do setor e garantindo que a experiência do usuário seja sempre a melhor possível.  
+Nosso compromisso é evoluir constantemente, acompanhando as tendências do setor e garantindo que a experiência do usuário seja sempre a melhor possível.
+
+![](imagens/logo_plim.jpg)  
