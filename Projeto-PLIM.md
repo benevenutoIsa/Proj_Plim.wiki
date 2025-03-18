@@ -1,5 +1,5 @@
 <p align="right">
-  <img src="logo_plim.jpg" width="150">
+  <img src="imagens/logo_plim.jpg" width="150">
 </p>
 
 # PLIM – Uma Loja de Jogos Online  
