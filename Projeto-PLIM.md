@@ -19,4 +19,4 @@ A **PLIM** se diferencia ao unificar o mercado, proporcionando uma alternativa i
 
 Nosso compromisso é evoluir constantemente, acompanhando as tendências do setor e garantindo que a experiência do usuário seja sempre a melhor possível.
 
-![](imagens/logo_plim.jpg)  
+![](https://github.com/benevenutoIsa/Proj_Plim/blob/main/imagens/logo_plim.jpg)  
