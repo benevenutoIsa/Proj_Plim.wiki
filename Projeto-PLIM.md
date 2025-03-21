@@ -1,5 +1,4 @@
 # PLIM – Uma Loja de Jogos Online  
----
 
 ## Introdução  
 
