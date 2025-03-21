@@ -13,15 +13,21 @@ O cliente inicia sua jornada pesquisando o jogo pelo nome, empresa que o desenvo
 
 Após a aprovação desses requisitos, o cliente pode adicionar o jogo ao carrinho e seguir para a aba de compras. Nesse estágio, é necessário que o usuário se identifique, realizando login ou cadastro na plataforma, para concluir a transação de forma segura e personalizada.
 
+![](https://github.com/benevenutoIsa/Proj_Plim/blob/main/imagens/compra.jpg)  
+
 ---
 
 ### Processo de Pagamento do Jogo
 Após a realização do cadastro, o cliente seleciona a forma de pagamento desejada (Cartão, Boleto ou PIX) e é redirecionado para a API do banco para concluir a transação. Depois da confirmação do pagamento, a página será recarregada automaticamente, e o cliente poderá acessar sua biblioteca, onde os jogos adquiridos estarão disponíveis imediatamente.
 
+![](https://github.com/benevenutoIsa/Proj_Plim/blob/main/imagens/pagamento.jpg)  
+
 ---
 
 ### Processo de Download do Jogo
 Após a compra, o cliente pode acessar sua biblioteca e solicitar o download do jogo adquirido. Em seguida, é aberta uma janela do sistema para selecionar o local de armazenamento. Após a escolha do destino, o jogo é baixado para o dispositivo e fica pronto para uso.
+
+![](https://github.com/benevenutoIsa/Proj_Plim/blob/main/imagens/download.jpg)  
 
 ---
 
