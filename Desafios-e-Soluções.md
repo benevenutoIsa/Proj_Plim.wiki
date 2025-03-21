@@ -1,5 +1,3 @@
-## Desafios e Soluções
-
 ### Problemas
 A fragmentação dos jogos em diversas plataformas cria uma série de desafios para os jogadores. Entre os principais problemas, destacam-se:
 
