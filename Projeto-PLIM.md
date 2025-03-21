@@ -1,5 +1,3 @@
-# PLIM – Uma Loja de Jogos Online  
-
 ## Introdução  
 
 A **PLIM** surge com o propósito de transformar a experiência de compra e acesso a jogos digitais. Nossa plataforma oferece um ambiente centralizado e inteligente, garantindo vantagens exclusivas aos consumidores.  
