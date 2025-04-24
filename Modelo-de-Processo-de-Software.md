@@ -1,8 +1,10 @@
 # Modelo de Processo de Software  
 
-Após analisar os modelos de processo de software estudados em classe, identificamos que o modelo **Integração e Configuração** é o mais adequado para o desenvolvimento da nossa plataforma de venda de jogos. Como existem diversas soluções Open Source e APIs disponíveis para os principais recursos da plataforma (como pagamentos e catálogo de jogos), podemos utilizá-las para reduzir o tempo de desenvolvimento e garantir maior confiabilidade.  
+Definimos que aproximadamente 70% do projeto será desenvolvido com base no modelo de **Integração e Configuração**, que é o mais adequado para o desenvolvimento da nossa plataforma de venda de jogos. Como existem diversas soluções Open Source e APIs disponíveis para os principais recursos da plataforma (como pagamentos e catálogo de jogos), podemos utilizá-las para reduzir o tempo de desenvolvimento e garantir maior confiabilidade. 
 
-## Benefícios do Modelo  
+Já os 30% restantes do desenvolvimento seguirão o modelo **Kanban**, com foco nos nossos diferenciais, como o sistema de fidelidade e a unificação de múltiplas lojas em um só lugar. Essa parte será tratada com uma abordagem mais incremental e visual, facilitando o acompanhamento das tarefas específicas relacionadas à inovação do projeto.
+
+## Benefícios dos Modelos  
 
 ### Agilidade no Desenvolvimento  
 Como o projeto tem prazos limitados, utilizar modelos prontos permite focar mais na personalização e na lógica do sistema, ao invés de desenvolver tudo do zero.  
@@ -15,3 +17,5 @@ Componentes já testados reduzem a chance de falhas graves, garantindo maior est
 
 ### Foco na Diferenciação  
 Como a inovação do projeto está na unificação dos jogos e no programa de fidelidade, o modelo permite que nos concentremos nesses diferenciais, sem gastar tempo reinventando funcionalidades básicas.  
+
+
