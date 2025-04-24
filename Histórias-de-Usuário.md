@@ -1,32 +1,32 @@
 # Histórias de Usuário  
 
 ## HU01 - Usuário novo se cadastrar na plataforma  
-**Descrição:** "Como um gamer, quero criar uma conta na plataforma, para acessar minha biblioteca e realizar compras."  
+**Descrição:** "Como um gamer, quero criar uma conta na plataforma, para poder usufruir das funcionalidades da mesma."   
 
 ### Critério de Aceitação:  
-- **Dado:** Acessar a plataforma.  
-- **Quando:** Cadastro de uma nova conta.  
-- **Então:** Cadastro realizado, permitindo acesso à biblioteca e compras.  
+- **Dado:** Gamer acessa a plataforma.   
+- **Quando:** Gamer completa o cadastro de uma nova conta.   
+- **Então:** Com o cadastro realizado, o gamer tem acesso a plataforma.
 
----
+--- 
 
 ## HU02 - Usuário faz login  
 **Descrição:** "Como um gamer cadastrado, quero fazer login na plataforma, para acessar minhas configurações e jogos comprados."  
 
 ### Critério de Aceitação:  
-- **Dado:** Estar logado na plataforma.  
-- **Quando:** Desejar acessar configurações e jogos.  
-- **Então:** Acesso liberado à biblioteca e configurações.  
+- **Dado:** Gamer já possui cadastro na plataforma.  
+- **Quando:** Gamer insere suas credenciais de acesso corretamente.  
+- **Então:** A plataforma libera o acesso à conta com configurações e biblioteca disponíveis.  
 
 ---
 
 ## HU03 - Usuário pesquisa um jogo específico  
-**Descrição:** "Como um gamer, quero pesquisar jogos pelo nome, gênero ou categoria, para encontrar rapidamente o que desejo comprar ou baixar."  
+**Descrição:** "Como um gamer, quero pesquisar jogos para encontrar rapidamente o que desejo comprar ou baixar."  
 
 ### Critério de Aceitação:  
-- **Dado:** Estar logado na plataforma.  
-- **Quando:** Quiser encontrar um jogo novo.  
-- **Então:** Encontrará o jogo e poderá comprá-lo ou baixá-lo.  
+- **Dado:** Gamer está logado na plataforma.  
+- **Quando:** Utiliza a barra de busca para encontrar um jogo.  
+- **Então:** A plataforma exibe resultados compatíveis com os critérios de pesquisa.  
 
 ---
 
@@ -34,9 +34,9 @@
 **Descrição:** "Como um gamer, quero ver recomendações de jogos baseadas nos meus interesses e histórico de compras, para descobrir títulos que combinam com meu gosto."  
 
 ### Critério de Aceitação:  
-- **Dado:** Estar logado na plataforma e ser um usuário ativo há mais de 1 mês.  
-- **Quando:** Explorar a aba de recomendados.  
-- **Então:** Encontrará jogos que se encaixam no seu perfil.  
+- **Dado:** Gamer está logado e possui histórico de uso na plataforma.  
+- **Quando:** Acessa a seção de jogos recomendados.  
+- **Então:** A plataforma exibe sugestões personalizadas com base em seu perfil.  
 
 ---
 
@@ -44,26 +44,37 @@
 **Descrição:** "Como um gamer, quero ver detalhes de um jogo (preço, descrição, requisitos, avaliações, etc.), para tomar uma decisão informada antes de comprá-lo."  
 
 ### Critério de Aceitação:  
-- **Dado:** Estar logado na plataforma.  
-- **Quando:** Procurar um jogo.  
-- **Então:** Encontrará os jogos e seus detalhes.  
+- **Dado:** Gamer está logado na plataforma.  
+- **Quando:** Seleciona um jogo disponível no catálogo.  
+- **Então:** A plataforma exibe todas as informações detalhadas sobre o jogo escolhido (preço, descrição, requisitos, avaliações, etc.).  
 
 ---
 
-## HU06 - Usuário adiciona um jogo ao carrinho e finaliza a compra  
-**Descrição:** "Como um gamer, quero adicionar um jogo ao carrinho e concluir a compra rapidamente, para garantir minha aquisição sem complicações."  
+## HU06 - Usuário adiciona um jogo ao carrinho
+**Descrição:** "Como um gamer, quero adicionar um jogo ao carrinho sem complicações."  
 
 ### Critério de Aceitação:  
-- **Dado:** Estar logado e na aba de pagamento.  
-- **Quando:** Estiver finalizando a compra.  
-- **Então:** Ao concluir o pagamento, o jogo estará disponível na biblioteca pessoal.  
+- **Dado:** Gamer está logado e escolheu um jogo para comprar.  
+- **Quando:** Adiciona o jogo ao carrinho.  
+- **Então:** O jogo é adicionado à biblioteca do gamer para ele poder realizar a compra futuramente.  
 
 ---
 
-## HU07 - Usuário acessa sua biblioteca de jogos  
+## HU07 - Usuário finaliza a compra de um jogo
+**Descrição:** "Como um gamer, quero concluir a compra rapidamente, para garantir minha aquisição sem complicações."  
+
+### Critério de Aceitação:  
+- **Dado:** Gamer está logado e acessa seu carrinho de compras.  
+- **Quando:** Acessa o carrinho e realiza o pagamento.  
+- **Então:** O jogo é adicionado à biblioteca do gamer após a confirmação da compra.  
+
+---
+
+## HU08 - Usuário acessa sua biblioteca de jogos  
 **Descrição:** "Como um gamer, quero acessar minha biblioteca de jogos comprados, para baixar ou jogar sem precisar procurar novamente."  
 
 ### Critério de Aceitação:  
-- **Dado:** Estar logado na plataforma.  
-- **Quando:** Selecionar um jogo da biblioteca.  
-- **Então:** O download será iniciado.  
+- **Dado:** Gamer está logado na plataforma.  
+- **Quando:** Acessa a aba de biblioteca pessoal.  
+- **Então:** Pode visualizar, baixar ou iniciar os jogos adquiridos.  
+
