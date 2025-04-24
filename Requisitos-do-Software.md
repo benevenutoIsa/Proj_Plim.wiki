@@ -19,7 +19,7 @@
 ### Requisitos de Produto  
 
 - **RNF01** – Os usuários serão identificados com login e senha (Segurança da Informação).  
-- **RNF02** – O sistema deve estar disponível 24x7 com 99,99% de disponibilidade.  
+- **RNF02** – O sistema deve estar disponível 24x7 com 99,9% de disponibilidade.  
 - **RNF03** – As informações de cadastro serão criptografadas (Segurança da Informação).  
 - **RNF04** – O tempo de resposta do sistema deve ser de até 1 segundo (Desempenho).  
 
@@ -29,6 +29,6 @@
 
 ### Requisitos Organizacionais  
 
-- **RNF06** – O sistema será feito em Java (Desenvolvimento).  
+- **RNF06** – O sistema será feito em React (Desenvolvimento).  
 - **RNF07** – O sistema utilizará banco de dados relacional (Desenvolvimento).  
 - **RNF08** – O sistema será implementado seguindo o modelo Serverless (Operação).  
